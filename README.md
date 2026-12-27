@@ -9,7 +9,7 @@ reads out a free-delivery A/B test, and ships a dashboard and a one-page CFO mem
 |---|---|
 | Report (M1-M4, M7) | `file:///C:/Users/91950/Downloads/night_delivery_report.pdf` |
 | CFO memo (M6, 1 page) | `file:///C:/Users/91950/Downloads/cfo_memo.pdf` |
-| Dashboard (M5) | `file:///C:/Users/91950/Downloads/Night%20delivery%20launch%20dashboard.html` 
+| Dashboard (M5) | `https://akansha-srivastava2.github.io/zipto_owl_project/` 
 
 ## Headline results
 | # | Question | Answer |
