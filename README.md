@@ -16,7 +16,7 @@ Key findings
 Deliverables
 Live dashboard- https://akansha-srivastava2.github.io/zipto_owl_project/
 Report- night_delivery_report.pdf
-SQL queries- https://github.com/akansha-srivastava2/zipto_owl_project/blob/main/zippto_queries.sql
+SQL queries- [https://github.com/akansha-srivastava2/zipto_owl_project/blob/main/zippto_queries.sql](https://github.com/Akansha-Srivastava2/zipto_owl_project/blob/main/zippto_queries.sql)
 Answers to the 12 questions
 #	Question	Answer
 1	Delivered orders after cleaning	316,981
