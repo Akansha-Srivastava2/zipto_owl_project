@@ -15,7 +15,7 @@ Key findings
 💰 Profitability is still open: contribution margin needs the cost sheet.
 Deliverables
 Live dashboard- https://akansha-srivastava2.github.io/zipto_owl_project/
-Report- night_delivery_report.pdf
+Report- https://github.com/Akansha-Srivastava2/zipto_owl_project/blob/main/night_delivery_report%20(1).pdf
 SQL queries- [https://github.com/akansha-srivastava2/zipto_owl_project/blob/main/zippto_queries.sql](https://github.com/Akansha-Srivastava2/zipto_owl_project/blob/main/zippto_queries.sql)
 Answers to the 12 questions
 #	Question	Answer
